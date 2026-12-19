@@ -1,6 +1,6 @@
 # LaceLab
 
-🚧 Project Status
+# 🚧 Project Status
 
 Currently on Hold
 
